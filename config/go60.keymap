@@ -664,7 +664,7 @@
         layer_Nav_Alt_Shift {
             bindings = <
  &trans     &trans            &trans               &trans             &trans         &trans                                                  &trans  &trans  &trans  &trans  &trans  &trans
- &trans     &trans          &kp HOME  &lt LAYER_Nav_Alt K            &kp END      &kp PG_UP                                                  &trans  &trans  &trans  &trans  &trans  &trans
+ &trans     &trans          &kp HOME  &kp LS(LA(UP))                 &kp END      &kp PG_UP                                                  &trans  &trans  &trans  &trans  &trans  &trans
  &trans  &kp LC(Y)  &kp LA(LS(LEFT))     &kp LA(LS(DOWN))  &kp LA(LS(RIGHT))      &kp PG_DN                                                  &trans  &trans  &trans  &trans  &trans  &trans
  &trans  &kp LC(Z)         &kp LC(X)            &kp LC(C)          &kp LC(V)  &kp LS(LC(V))                                                  &trans  &trans  &trans  &trans  &trans  &trans
                               &trans               &trans             &trans                                                                         &trans  &trans  &trans
